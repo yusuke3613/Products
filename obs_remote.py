@@ -18,7 +18,7 @@ st.title("❄️ 雪まつり OBSリモコン (最終調整版)")
 # サイドバー
 st.sidebar.title("接続設定")
 host = st.sidebar.text_input("IP (VPN)", value="100.x.x.x")
-port = st.sidebar.number_input("Port", value=4455)
+port = st.sidebar.number_input("Port", value=****)
 password = st.sidebar.text_input("PW", type="password")
 
 # --- 核心：どんな階層からでもデータを抜く関数 ---
